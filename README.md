@@ -4,7 +4,7 @@ A stunning React Native Expo anime streaming app with an authentic 1980s/90s CRT
 
 ## 🎮 Features
 
-- **Retro Tube TV Design**: Authentic CRT bezel, scanline overlays, phosphor glow effects, wood-grain textures, and physical control-style buttons
+- **Retro Tube TV Design**: Authentic 1980s/90s CRT bezel with thick frames, LED indicators, physical control knobs, scanline overlays, phosphor glow effects, and wood-grain textures
 - **Browse Anime**: Trending, popular, and currently airing anime from AniList
 - **Search**: Debounced search with instant results
 - **Favorites**: Save and organize your favorite anime
@@ -25,6 +25,7 @@ RetroStream/
 │   │   │   │   ├── index.tsx           # Home - Channel Guide
 │   │   │   │   ├── search.tsx          # Search - Tune In
 │   │   │   │   ├── favorites.tsx       # Favorites - My Tapes
+│   │   │   │   ├── settings.tsx        # Settings - Menu
 │   │   │   │   └── _layout.tsx         # Tab navigation
 │   │   │   ├── anime/[id].tsx          # Anime detail page
 │   │   │   ├── watch/[id].tsx          # Video player screen
@@ -194,13 +195,14 @@ Stream anime episodes:
 - Auto-tracks watch progress
 - Fullscreen support
 
-### 6. Settings
+### 6. Settings - Menu Tab
 Configure the app:
 - **Streaming API**: Aniwatch base URL + test button
 - **Display**: Scanline intensity, phosphor color, static noise toggle
 - **Playback**: Default language (Sub/Dub), video quality
 - **Supabase** (Coming Soon): URL, key, sync toggle
 - All settings auto-persist to local storage
+- Accessible from the MENU tab in the bottom navigation
 
 ## 🔌 API Integration
 

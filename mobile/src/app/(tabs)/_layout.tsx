@@ -83,6 +83,23 @@ export default function TabLayout() {
           tabBarIcon: ({ color }: { color: string }) => <TabBarIcon name="heart" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="settings"
+        options={{
+          title: 'Settings',
+          tabBarLabel: ({ focused }) => (
+            <View className="items-center gap-1">
+              {focused ? (
+                <View className="w-2 h-2 bg-red-600 rounded-full" />
+              ) : null}
+              <RetroText variant="small" color={focused ? 'amber' : 'white'}>
+                MENU
+              </RetroText>
+            </View>
+          ),
+          tabBarIcon: ({ color }: { color: string }) => <TabBarIcon name="gear" color={color} />,
+        }}
+      />
     </Tabs>
   );
 }
